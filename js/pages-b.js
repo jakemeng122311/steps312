@@ -127,7 +127,7 @@
   // 10 尾页
   PAGES.push({ name: '把路留出来', render: function (r, a) {
     a.light(); a.hud(null); r.classList.add('light');
-    r.innerHTML = '<div class="scroll"><h2>把路留出来</h2><p>几分钟的黑暗，替代不了任何人的生活。我只想记住一件事：<b>让人停下的，常常不是眼睛，是路。</b></p><p style="margin-top:.6em">下次低头看见那条黄色，我会想起第 97 步。</p><div class="acts"><button class="btn main" id="again">换一种选择，再走一次</button></div><h3>作品信息</h3><p class="small">' + CONFIG.course + '<br>' + CONFIG.team + '<br>剧情与人物为虚构，时间、步数与安心值为叙事设定。</p><h3>数据与知识来源</h3><p class="small">国家统计局、第二次全国残疾人抽样调查领导小组《2006 年第二次全国残疾人抽样调查主要数据公报》；《中华人民共和国无障碍环境建设法》；《无障碍设计规范》GB 50763-2012；Vision Australia 与 RNIB 的引路指南。<br>国务院已决定自 2026 年 6 月起开展第三次全国残疾人抽样调查，本作沿用第二次调查数据。</p><h3>素材来源</h3><p class="small">画面由 Canvas / CSS / SVG 代码绘制，声音由 Web Audio 实时合成，二维码由项目自带代码生成。没有使用外链图片、字体、音乐或第三方程序库。文字使用设备自带字体显示。</p><h3>AI 辅助创作声明</h3><p class="small">工具：Claude Code（模型 Claude Opus 5.5，Anthropic）。<br>参与环节：选题构思与分页脚本、文案撰写、资料检索、交互与音效代码编写、画面代码绘制、自动化测试与截图、策划书初稿与排版。<br>本组提出公益方向与创作要求，并负责提交前的核对与修改。没有使用 AI 生成的照片、音乐或配音。</p></div>';
+    r.innerHTML = '<div class="scroll"><h2>把路留出来</h2><p>几分钟的黑暗，替代不了任何人的生活。我只想记住一件事：<b>让人停下的，常常不是眼睛，是路。</b></p><p style="margin-top:.6em">下次低头看见那条黄色，我会想起第 97 步。</p><div class="acts"><button class="btn main" id="again">换一种选择，再走一次</button></div></div>';
     r.querySelector('#again').onclick = function () { SFX.click(); a.restart(); };
   } });
 })();
